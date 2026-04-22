@@ -1,0 +1,88 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+
+/* Barra de Acessibilidade */
+#access-nav {
+    background: #222;
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+#access-nav a, #access-nav button {
+    color: white;
+    font-size: 0.8rem;
+    text-decoration: none;
+    background: none;
+    border: 1px solid #555;
+    cursor: pointer;
+}
+
+/* Cabeçalho */
+header {
+    background: #0056b3;
+    color: #fff;
+    padding: 1rem 0;
+    border-bottom: #013d7e 3px solid;
+}
+
+.logo span { color: #ffd700; }
+
+nav ul {
+    float: right;
+    list-style: none;
+    margin-top: 10px;
+}
+
+nav li { display: inline; margin-left: 20px; }
+
+nav a { color: #fff; text-decoration: none; font-weight: bold; }
+
+/* Banner Principal */
+.hero {
+    background: #fff;
+    padding: 60px 0;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.hero h2 { font-size: 2.5rem; color: #0056b3; }
+
+.btn-doar, .btn-principal {
+    background: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+/* Modo Alto Contraste (Ativado via JS) */
+.alto-contraste {
+    background-color: black !important;
+    color: yellow !important;
+}
+
+.alto-contraste header, .alto-contraste footer {
+    background-color: #000 !important;
+    border-color: yellow !important;
+}
+
+.alto-contraste a { color: yellow !important; }

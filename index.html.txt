@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instituto Incluir | Apoio e Inclusão</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Importando ícones e fontes de acessibilidade -->
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Barra de Acessibilidade Rápida -->
+    <nav id="access-nav" aria-label="Acessibilidade">
+        <a href="#conteudo-principal" accesskey="1">Ir para o conteúdo (Alt+1)</a>
+        <button onclick="toggleContraste()">Alto Contraste</button>
+    </nav>
+
+    <header>
+        <div class="container">
+            <h1 class="logo">Instituto <span>Incluir</span></h1>
+            <nav>
+                <ul>
+                    <li><a href="#sobre">Quem Somos</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#doar" class="btn-doar">Quero Doar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo-principal">
+        <section class="hero">
+            <div class="container">
+                <h2>Transformando vidas através da inclusão.</h2>
+                <p>Oferecemos suporte técnico, jurídico e social para PCDs em todo o Brasil.</p>
+                <a href="#contato" class="btn-principal">Saiba Mais</a>
+            </div>
+        </section>
+
+        <section id="sobre" class="info">
+            <div class="container">
+                <h3>Nossa Missão</h3>
+                <p>Garantir que cada indivíduo tenha acesso a oportunidades iguais, removendo barreiras físicas e digitais.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Instituto Incluir - Sem fins lucrativos.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
